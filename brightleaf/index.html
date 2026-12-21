@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BrightLeaf — Year-Round Resolution Tracker</title>
+  <style>
+    :root {
+      --forest: #143628;
+      --emerald: #2D8A56;
+      --gold: #E9A820;
+      --bg: #F6F8F7;
+      --card: #FFFFFF;
+      --text: #1B2620;
+      --muted: #5A6B62;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #143628, #215A41, #2D7D58);
+      color: #fff;
+      padding: 64px 24px;
+      text-align: center;
+    }
+    header h1 { margin: 0 0 12px; font-size: 2.5rem; letter-spacing: -0.02em; }
+    header p { margin: 0 auto; max-width: 560px; opacity: 0.92; font-size: 1.1rem; }
+    main { max-width: 780px; margin: -28px auto 64px; padding: 0 20px; }
+    .card {
+      background: var(--card);
+      border-radius: 20px;
+      padding: 28px;
+      box-shadow: 0 10px 30px rgba(20, 54, 40, 0.08);
+      margin-bottom: 20px;
+    }
+    h2 { margin-top: 0; color: var(--forest); }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    .links { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-top: 24px; }
+    .btn {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 600;
+      background: rgba(255,255,255,0.16);
+      color: #fff;
+      border: 1px solid rgba(255,255,255,0.28);
+    }
+    .btn:hover { background: rgba(255,255,255,0.24); }
+    footer { text-align: center; color: var(--muted); font-size: 0.9rem; padding-bottom: 40px; }
+    footer a { color: var(--emerald); text-decoration: none; margin: 0 10px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>BrightLeaf</h1>
+    <p>Turn over a bright new leaf all year long. Track recurring habits, quit or limit bad habits, count numeric goals, and check off milestones—100% privately on your iPhone.</p>
+    <div class="links">
+      <a class="btn" href="support.html">Support &amp; FAQ</a>
+      <a class="btn" href="privacy.html">Privacy Policy</a>
+    </div>
+  </header>
+  <main>
+    <div class="card">
+      <h2>Built for Real Year-Long Resolutions</h2>
+      <ul>
+        <li><strong>Organized by Resolution Year:</strong> Track 2026, 2027, and future years—with one-tap carryover from prior years.</li>
+        <li><strong>4 Flexible Goal Types:</strong> Recurring Habits (any count per Day, Week, Month, or custom period), Quit / Limit, Numeric Targets, and Milestone Paths.</li>
+        <li><strong>Daily &amp; Yearly Momentum:</strong> See both how you're doing right now and your big-picture progress for the year.</li>
+        <li><strong>Smart Auto-Skip Reminders:</strong> Never get nagged for a goal you've already completed today.</li>
+        <li><strong>12-Month Heatmap, Monthly Reflections &amp; CSV Export:</strong> Full visibility and full ownership of your data.</li>
+      </ul>
+    </div>
+  </main>
+  <footer>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="support.html">Support</a>
+    <a href="mailto:solitaryappdev@gmail.com">solitaryappdev@gmail.com</a>
+  </footer>
+</body>
+</html>
